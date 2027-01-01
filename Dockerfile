@@ -1,4 +1,4 @@
-FROM serversideup/php:8.3-cli@sha256:90310b8b4ffc7a253776cefcd2513220824d5f6f39b90bb3b36d9e6786283a33
+FROM serversideup/php:8.3-cli@sha256:e2c2c821e06e87482acafd3a3906518937aff74e5ffff96325466153a1de758d
 
 ARG USER_ID
 ARG GROUP_ID
